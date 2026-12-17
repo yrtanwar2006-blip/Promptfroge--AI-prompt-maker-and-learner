@@ -1,0 +1,17 @@
+{
+  "name": "promptforge",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PromptForge — AI Prompt Maker and Learner Studio (full-stack: Express + SQLite + LLM evaluation)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "appendix": "node tools/build-appendix.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
